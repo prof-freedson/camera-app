@@ -38,7 +38,23 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Permitir acesso à câmera."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Permitir salvar fotos na galeria.",
+          "savePhotosPermission": "Permitir salvar fotos na galeria.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ],
+      "expo-barcode-scanner",
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": true,

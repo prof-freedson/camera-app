@@ -41,3 +41,7 @@ app-example
 # generated native folders
 /ios
 /android
+
+# tutoriais
+tutorial_camera_expo.html
+tutorial_camera_expo.md
