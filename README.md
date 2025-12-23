@@ -14,3 +14,30 @@ Este projeto é uma aplicação prática desenvolvida com **React Native** e **E
 *   React Native
 *   expo-camera
 *   expo-barcode-scanner
+
+## Como Executar
+
+1. Clone o repositório:
+```bash
+git clone https://github.com/prof-freedson/camera-app.git
+```
+
+2. Navegue até o diretório do projeto:
+```bash
+cd camera-app
+```
+
+3. Instale as dependências:
+```bash
+npm install
+```
+
+4. Execute o projeto:
+```bash
+npx expo start
+```
+
+> *OBSERVAÇÃO:*
+> Essa aplicação foi desenvolvida para fins educacionais e de aprendizado. Ela não deve ser usada para fins comerciais ou de produção.
+> Essa aplicação foi desenvolvida para ser usada apenas no Android e no iOS.
+
